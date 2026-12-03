@@ -20,9 +20,9 @@ public:
             int r2 = (c2 == n) ? INT_MAX : nums2[c2]; 
 
             if (l1 <= r2 && l2 <= r1) {
-                if ((m + n) % 2 == 0)
+                if ((m + n) % 2 == 0){
                     return (max(l1, l2) + (double)min(r1, r2)) / 2;
-
+                }
                 return max(l1, l2);
             }
             else if (l1 > r2) {
