@@ -17,7 +17,7 @@ public:
             int l2 = (c1 == 0) ? INT_MIN : nums2[c2 - 1];
 
             int r1 = (c1 == m) ? INT_MAX : nums1[c1];
-            int r2 = (c2 == n) ? INT_MAX : nums2[c2];
+            int r2 = (c2 == n) ? INT_MAX : nums2[c2]; 
 
             if (l1 <= r2 && l2 <= r1) {
                 if ((m + n) % 2 == 0)
