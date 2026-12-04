@@ -12,7 +12,6 @@ public:
             rev = rev * 10 + digit;
             x = x / 10;
         }
-
         return original == rev;
     }
 };
