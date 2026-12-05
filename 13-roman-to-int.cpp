@@ -10,7 +10,6 @@ public:
             {'D', 500},
             {'M', 1000}
         };
-
         int ans = 0;
 
         for (int i = 0; i < s.length(); i++) {
