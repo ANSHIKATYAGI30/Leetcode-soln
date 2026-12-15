@@ -1,4 +1,4 @@
-class Solution {
+class Solution{
 public:
     void solve(int open, int close, int n, string s, vector<string>& ans){
         if(s.length() == 2 * n){
