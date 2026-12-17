@@ -9,7 +9,6 @@ public:
                 dp[i] += dp[j - 1] * dp[i - j];
             }
         }
-
         return dp[n];
     }
 };
