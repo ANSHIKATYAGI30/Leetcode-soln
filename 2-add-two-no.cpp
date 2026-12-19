@@ -21,7 +21,6 @@ public:
             }
 
             carry = sum / 10;
-
             int digit = sum % 10;
 
             current->next = new ListNode(digit);
