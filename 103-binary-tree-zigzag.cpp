@@ -36,13 +36,11 @@ public:
                 else {
                     index = size - 1 - i;
                 }
-
                 level[index] = node->val;
 
                 if(node->left != NULL) {
                     q.push(node->left);
                 }
-
                 if(node->right != NULL) {
                     q.push(node->right);
                 }
