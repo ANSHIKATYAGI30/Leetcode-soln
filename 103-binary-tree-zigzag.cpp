@@ -29,7 +29,7 @@ public:
             for(int i = 0; i < size; i++) {
                 TreeNode* node = q.front();
                 q.pop();
-                int index;
+                int index; 
                 if(leftToRight) {
                     index = i;
                 }
