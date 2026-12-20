@@ -9,7 +9,7 @@
  *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
  * };
  */
-class Solution {
+class Solution { 
 public:
     bool hasPathSum(TreeNode* root, int targetSum) {
         if(root == NULL){ 
