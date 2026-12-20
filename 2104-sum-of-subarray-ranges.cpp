@@ -10,7 +10,7 @@ public:
                 mins = min(mins, nums[j]);
                 maxs = max(maxs, nums[j]);
                 ans += (long long)maxs - mins;
-            }
+            } 
         }
         return ans;
     }
