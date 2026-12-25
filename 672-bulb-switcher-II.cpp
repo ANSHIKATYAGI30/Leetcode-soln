@@ -4,7 +4,7 @@ public:
         set<string> states;
         int bulbs = min(n, 6);
 
-        for(int mask = 0; mask < 16; mask++) {
+        for(int mask = 0; mask < 16; mask++){
             int count = 0;
 
             for(int i = 0; i < 4; i++) {
