@@ -7,7 +7,7 @@ public:
                 digits.insert(ch - '0');
             }
         }
-        if (digits.size() < 2) {
+        if (digits.size() < 2) { 
             return -1;
         }
         auto it = digits.rbegin();
