@@ -10,8 +10,8 @@ public:
         if (digits.size() < 2) { 
             return -1;
         }
-        auto it = digits.rbegin();
-        ++it;
-        return *it;
+        auto i = digits.rbegin();
+        ++i;
+        return *i;
     }
 };
